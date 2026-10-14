@@ -1,0 +1,254 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    color: #222;
+    background-color: #f4f6f8;
+    background-image: url("background_image.jpg");
+    background-size: cover;
+    background-attachment: fixed;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header {
+    background-color: #f4c2cf;
+    padding: 20px;
+}
+
+h1 {
+    font-family: "Courier New", monospace;
+    font-weight: 500;
+    text-align: center;
+    margin: 10px 0;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 18px;
+    font-family: "Courier New", monospace;
+    text-align: center;
+    background-color: #17202a;
+    padding: 18px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 12px;
+    border-radius: 4px;
+}
+
+nav a:hover,
+nav a[aria-current="page"] {
+    color: #17202a;
+    background-color: white;
+}
+
+section,
+main {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.indexHeader,
+.header2,
+.headerForm {
+    background-color: #3067cd;
+    color: white;
+    padding: 22px;
+}
+
+.headingForm {
+    background-color: transparent;
+    color: white;
+    font-family: "Courier New", monospace;
+    font-weight: 500;
+}
+
+.image1,
+.image2 {
+    text-align: center;
+    padding: 18px;
+}
+
+.image1 img,
+.image2 img {
+    display: block;
+    max-width: 100%;
+    max-height: 420px;
+    width: auto;
+    height: auto;
+    margin: 0 auto;
+    object-fit: contain;
+}
+
+.indexSection,
+.section2,
+.form {
+    max-width: 1100px;
+    margin: 22px auto;
+    padding: 24px;
+    background: rgba(255, 255, 255, 0.96);
+    border-radius: 8px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+.form {
+    max-width: 650px;
+}
+
+.labelForm {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    margin-bottom: 16px;
+}
+
+.labelForm label {
+    font-weight: 600;
+}
+
+.labelForm input {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #b8c0cc;
+    border-radius: 5px;
+    font: inherit;
+}
+
+.labelForm input:focus {
+    outline: 2px solid #8bb8ff;
+    border-color: #3067cd;
+}
+
+button,
+.button-link {
+    display: inline-block;
+    padding: 10px 16px;
+    border: 0;
+    border-radius: 5px;
+    background-color: #3067cd;
+    color: white;
+    font: inherit;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+button:hover,
+.button-link:hover {
+    background-color: #214b98;
+}
+
+.button-link.secondary {
+    background-color: #475569;
+}
+
+.button-link.secondary:hover {
+    background-color: #334155;
+}
+.button-link.third {
+    background-color: #475569;
+}
+
+.button-link.third:hover {
+    background-color: #334155;
+}
+
+.table-wrap {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.tabelKendaraan,
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 18px 0;
+    background-color: white;
+}
+
+.tabelKendaraan th,
+.tabelKendaraan td,
+table th,
+table td {
+    border: 1px solid #d5dbe3;
+    padding: 12px;
+    text-align: left;
+}
+
+.tabelKendaraan th,
+table th {
+    background-color: #17202a;
+    color: white;
+}
+
+.tabelKendaraan tbody tr:nth-child(even),
+table tbody tr:nth-child(even) {
+    background-color: #f1f5f9;
+}
+
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.message {
+    padding: 12px 14px;
+    border-radius: 5px;
+    margin: 12px 0 18px;
+}
+
+.message.success {
+    color: #14532d;
+    background-color: #dcfce7;
+}
+
+.message.error {
+    color: #7f1d1d;
+    background-color: #fee2e2;
+}
+
+footer {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgba(255, 255, 255, 0.95);
+    padding: 20px;
+    margin-top: 28px;
+}
+
+footer img {
+    max-width: 100%;
+    height: auto;
+}
+
+.footer2 {
+    text-align: center;
+}
+
+.footer2 ul {
+    list-style-position: inside;
+    padding: 0;
+}
+
+@media (max-width: 600px) {
+    nav {
+        gap: 6px;
+    }
+
+    .section2,
+    .indexSection,
+    .form {
+        margin: 12px;
+        padding: 16px;
+    }
+
+    .tabelKendaraan th,
+    .tabelKendaraan td {
+        padding: 8px;
+        font-size: 14px;
+    }
+}
