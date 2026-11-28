@@ -1,0 +1,41 @@
+body {
+    font-family: Arial;
+    margin: 20px;
+    background: #eeeeee;
+}
+
+header {
+    background: #ff3103;
+    color: white;
+    padding: 15px;
+}
+
+nav {
+    margin: 20px 0;
+}
+
+nav a {
+    margin-right: 15px;
+}
+
+main {
+    background: rgb(213, 217, 218);
+    padding: 20px;
+}
+
+.box {
+    border: 1px solid #9bb532;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+th, td {
+    border: 1px solid #999999;
+    padding: 8px;
+    text-align: left;
+}
